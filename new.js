@@ -1,6 +1,6 @@
-function salutation(name){
+function greetings(name){
     
     console.log("hello " + name)
 }
 
-salutation("ahmad")
+greetings("ahmad")
